@@ -44,11 +44,11 @@ A verified arbitrage transaction on Solana demonstrates the profit potential:
   Your browser does not support the video tag.
 </video>
 
-**Download:** [arbitrage_bot.mp4](https://github.com/z3roai/solana-arbitrage-bot/raw/main/assets/arbitrage_bot.mp4)
+**Download:** [arbitrage_bot.mp4](https://github.com/oxtimoa/solana-arbitrage-bot/raw/main/assets/arbitrage_bot.mp4)
 
 ### Presentation
 
-[Download Presentation Deck](https://github.com/z3roai/solana-arbitrage-bot/raw/main/assets/showcase.pptx) | [showcase.pptx](https://github.com/z3roai/solana-arbitrage-bot/raw/main/assets/showcase.pptx)
+[Download Presentation Deck](https://github.com/oxtimoa/solana-arbitrage-bot/raw/main/assets/showcase.pptx) | [showcase.pptx](https://github.com/oxtimoa/solana-arbitrage-bot/raw/main/assets/showcase.pptx)
 
 ### Screenshot
 
@@ -107,8 +107,8 @@ All transactions are verifiable on-chain via Solscan links provided above.
 
 **Contact:** For investment inquiries, please reach out via:
 
-- **Discord:** [@dev_ferris](https://discordapp.com/users/659014195592822845)
-- **Telegram:** [@dev_ferris](https://t.me/dev_ferris)
+- **Discord:** [@OxTechdare](https://discordapp.com/users/1230318526544351263)
+- **Telegram:** [@OxTechdare](https://t.me/techdare)
 
 ---
 
@@ -124,7 +124,7 @@ All transactions are verifiable on-chain via Solscan links provided above.
 **Last Updated:** 2025  
 **Status:** Active Development
 
-Unleash the power of Solana with the z3roai/Solana-Arbitrage-Bot! This isn't just software; it's your high-frequency gateway to capitalizing on arbitrage opportunities within the Solana ecosystem. We're talking MEV strategies, DEX trading, and flash loan integrations, all designed to maximize your profits. This bot is engineered for experienced traders and developers seeking to automate their Solana journey. Dominate the market with lightning-fast execution and smart algorithms. Dive into the code, explore the possibilities, and take control of your crypto trading destiny. The future of Solana arbitrage is here, and it's open-source and ready to be deployed! Get ready to arbitrage like never before!
+Unleash the power of Solana with the oxtimoa/Solana-Arbitrage-Bot! This isn't just software; it's your high-frequency gateway to capitalizing on arbitrage opportunities within the Solana ecosystem. We're talking MEV strategies, DEX trading, and flash loan integrations, all designed to maximize your profits. This bot is engineered for experienced traders and developers seeking to automate their Solana journey. Dominate the market with lightning-fast execution and smart algorithms. Dive into the code, explore the possibilities, and take control of your crypto trading destiny. The future of Solana arbitrage is here, and it's open-source and ready to be deployed! Get ready to arbitrage like never before!
 
 ## 🔑 Keywords
 
