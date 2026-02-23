@@ -107,8 +107,8 @@ All transactions are verifiable on-chain via Solscan links provided above.
 
 **Contact:** For investment inquiries, please reach out via:
 
-- **Discord:** [@OxTechdare](https://discordapp.com/users/1230318526544351263)
-- **Telegram:** [@OxTechdare](https://t.me/techdare)
+- **Discord:** [OxTechdare](https://discordapp.com/users/1230318526544351263)
+- **Telegram:** [OxTechdare](https://t.me/oxtechdare)
 
 ---
 
